@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+.signtop {
+    padding-top: 120px;
+  }
+  
+  .left_data {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+  }
+  
+  .left_data h3 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .form-field {
+    margin: 0 auto 20px; /* top and bottom margin set to 0, left and right margins set to auto */
+    width: 80%;
+   
+
+  }
+  
+  .form-field input[type="email"],
+  .form-field input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+  }
+  
+  .form-field input[type="email"]:focus,
+  .form-field input[type="password"]:focus {
+    border-color: #67c5ff;
+    box-shadow: 0 0 5px rgba(103, 197, 255, 0.5);
+  }
+  
+  .form-field button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    background-color: #67c5ff;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  .form-field button[type="submit"]:hover {
+    background-color: #5cb8e6;
+  }
+  
+  .text-danger {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+  
+  .sign-img img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+

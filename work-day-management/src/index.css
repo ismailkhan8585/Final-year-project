@@ -1,0 +1,207 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+
+/* Headerrrrrrrrrrrrrrrrrrr */
+/* Header */
+.navbar {
+  background-color: #343a40; /* Dark grey background color */
+  padding: 1rem 0; /* Add padding to the top and bottom of the navbar */
+  border-bottom: 1px solid #ffffff; /* Add a white border at the bottom of the navbar */
+}
+
+.navbar-brand img {
+  margin-right: 10px; /* Add some right margin to the logo */
+}
+
+.nav-link {
+  color: #ec1717; /* White text color */
+  margin-right: 30px; /* Add some right margin to each nav link */
+  font-weight: bold; /* Make the font weight bold */
+   /* Convert text to uppercase */
+  transition: color 0.3s ease; /* Smooth transition for color change */
+}
+
+/* .nav-link:hover {
+  color: red; 
+} */
+
+.navbar-toggler {
+  border-color: #ffffff; /* White border color for the toggler */
+}
+ 
+/* .navbar-toggler-icon {
+  background-color: rgb(37, 35, 35); 
+}  */
+
+.navbar-light .navbar-toggler-icon {
+  filter: brightness(0) invert(1); /* Invert the toggler icon for light navbar */
+}
+
+.btn-outline-light {
+  border-color: #ffffff; /* White border color for outline buttons */
+  color: #ffffff; /* White text color for outline buttons */
+  font-weight: bold; /* Make the font weight bold */
+  transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition for color change */
+}
+
+.btn-outline-light:hover {
+  background-color: #ffffff; /* White background color on hover */
+  color: #343a40; /* Dark grey text color on hover */
+}
+
+
+
+
+
+/* Home page ///////////*/
+.home{
+  margin-top: 70px;
+  background-color: darkgray;
+  height: 300vh;
+}
+.Home_1 img{
+  width: 90%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 40px;
+  object-position: center;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+
+}
+
+.Home_1 img {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1); /* Adjust the values as needed */
+}
+
+.Home_1 img:hover {
+  transform: scale(1.1); /* Increase the size on hover */
+}
+
+.Home_2 img{
+  width: 90%;
+  margin-top: 30px;
+  height: 330px;
+  object-fit: contain;
+  border-radius: 40px;
+  object-position: center;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+
+}
+
+.Home_2 img {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1); /* Adjust the values as needed */
+}
+
+.Home_2 img:hover {
+  transform: scale(1.1); /* Increase the size on hover */
+}
+
+.Home-wr-1{
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: white;
+}
+
+.Home-wr-2{
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: wheat;
+padding-top: 20px;
+}
+
+.home-heading {
+  color: wheat; /* Example color */
+  font-size: 2.5rem; /* Example font size */
+  margin-bottom: 10px; /* Example margin */
+  padding-top: 10px;
+}
+/* Home.css */
+.Home-button{
+  margin-top: 0px; /* Adjust margin as needed */
+  background-color: #86469C; /* Custom background color */
+  color: #ffffff; /* Custom text color */
+  border: none; /* Remove default border */
+  border-radius: 5px; /* Add border radius for rounded corners */
+  padding: 10px; /* Add padding for better spacing */
+  cursor: pointer; /* Change cursor to pointer on hover */
+  transition: background-color 0.3s ease; /* Add smooth transition for hover effect */
+  /* width: 400px; */
+}
+
+.Home-button:hover{
+  background-color: #f3e8f7; /* Change background color on hover */
+  color: black;
+}
+
+
+
+/* Projectsss css */
+
+.projects-h{
+  margin-top: 90px;
+}
+
+
+
+/* Card cssssssssss */
+
+
+.Card-Top{
+  margin-top: 80px;
+}
+
+/* Card csss */
+
+.Task-top-m{
+  margin-top: 90px;
+}
+
+
+/* Setting css */
+.sett-top-m{
+  margin-top: 90px;
+}
+
+/* Project card css */
+.project-m-top{
+  margin-top: 70px;
+}
+
+
+
+
+/* ProjectDetail  cssssss */
+
+.Projectdetail-m{
+  margin-top: 90px;
+}
+
+/* Timetracking-m.... */
+.Timetracking-m{
+  margin-top: 90px;
+}
+
+/* Setting Page */
+
+.Setting-h{
+  margin-top: 90px;
+}
+
+/* Projectdetails */
+
+.project_details{
+  padding-top: 100px;
+}
+
+

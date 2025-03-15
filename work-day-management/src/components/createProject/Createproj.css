@@ -1,0 +1,34 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.custom-form-margin {
+  padding-top: 85px;
+  margin-bottom: 40px;
+}
+
+.custom-image-margin {
+  padding-top: 130px;
+}
+
+/* Task lists .. */
+.Task-list-m{
+  margin-top: 80px;
+  
+
+}
+
+/* Edit Task */
+
+.Edittask-m{
+  margin-top: 90px;
+}
+
+
+/* deletetask */
+
+.Deletetask-m{
+  margin-top: 80px;
+}
